@@ -3,28 +3,39 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>הזמנה לדייט יום הולדת</title>
+  <title>הזמנה ללילה בדרום</title>
   <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <div class="wrap">
     <div class="card">
-      <h1 id="greeting">שלום יהלי לוי, את מוזמנת לדייט יום הולדת עם בן זוגך</h1>
 
-      <button id="confirmBtn" class="btn primary">האם את מאשרת?</button>
-
-      <div id="celebrate" class="celebrate hidden">
-        <div id="yayText" class="yay">ישששששש, יהיה כיף בטירוף!!!</div>
-        <div id="heart" class="heart">❤️</div>
+      <!-- מסך פתיחה -->
+      <div id="screen1">
+        <div class="photos">
+          <img src="desert.jpg" alt="כרמי עבדת" class="photo photo-desert" />
+          <img src="couple.jpg" alt="יהלי ובן זוגה" class="photo photo-couple" />
+        </div>
+        <h1 id="greeting">יהלי לוי היקרה,<br>את מוזמנת עם בן זוגך<br>ללילה בכרמי עבדת<br>לכבוד יום הולדתך<br><span class="small-note">(באיחור קל באשמת המרכז הארצי)</span></h1>
+        <button id="confirmBtn" class="btn primary">האם את מאשרת?</button>
       </div>
 
-      <div id="addCalendarWrapper" class="add-calendar hidden">
-        <a id="calendarBtn" class="btn secondary" target="_blank" rel="noopener noreferrer">רוצה להוסיף ליומן שתתרגשי מזה יותר?</a>
+      <!-- מסך אחרי אישור -->
+      <div id="screen2" class="hidden">
+        <div id="celebrate" class="celebrate">
+          <div id="yayText" class="yay">ישששששש, יהיה כיף בטירוף!!!</div>
+          <div id="heart" class="heart">❤️</div>
+        </div>
+
+        <div id="addCalendarWrapper" class="add-calendar">
+          <a id="calendarBtn" class="btn secondary" target="_blank" rel="noopener noreferrer">רוצה להוסיף ליומן?</a>
+        </div>
+
+        <p id="dateText" class="small">תאריך: שישי–שבת, 11–12 באפריל 2026</p>
+        <p id="locationText" class="small">מיקום: כרמי עבדת, הנגב</p>
       </div>
 
-      <p id="dateText" class="small hidden">תאריך: יום רביעי, 25 במרץ 2026 • 19:15–21:15</p>
-      <p id="locationText" class="small hidden">מיקום: גורדון 17, תל אביב יפו</p>
     </div>
   </div>
   <script src="app.js"></script>
